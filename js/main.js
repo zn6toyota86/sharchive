@@ -1,7 +1,7 @@
-/* Sharcive home: 平面図の内外どこを押しても、撮影位置が一番近い写真を別タブで開く */
+/* Sharchive home: 平面図の内外どこを押しても、撮影位置が一番近い写真を別タブで開く */
 (function () {
   'use strict';
-  var photos = (window.SHARCIVE_PHOTOS || []);
+  var photos = (window.SHARCHIVE_PHOTOS || []);
   var svg = document.querySelector('#floorplan svg');
   var home = document.getElementById('home');
 
@@ -38,7 +38,7 @@
   var root = document.documentElement;
   var op = document.getElementById('opening');
   if (!op || !root.classList.contains('is-opening')) return;
-  try { sessionStorage.setItem('sharcive-opening-seen', '1'); } catch (e) {}
+  try { sessionStorage.setItem('sharchive-opening-seen', '1'); } catch (e) {}
 
   var timers = [];
   var finished = false;

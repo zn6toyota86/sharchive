@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sharcive</title>
-<meta name="claude:search" content="Sharcive is a minimal black-on-white web archive of a shared house. The home page shows a line-drawn architectural floor plan; clicking anywhere opens the photo taken nearest to that point. An about page holds a short description.">
-<meta name="description" content="Sharcive is an archive of シャーハウス, a nagaya passed down through generations of Tama Art University students.">
+<title>Sharchive</title>
+<meta name="claude:search" content="Sharchive is a minimal black-on-white web archive of a shared house. The home page shows a line-drawn architectural floor plan; clicking anywhere opens the photo taken nearest to that point. An about page holds a short description.">
+<meta name="description" content="Sharchive is an archive of シャーハウス, a nagaya passed down through generations of Tama Art University students.">
 <link rel="stylesheet" href="https://use.typekit.net/gbt5kkf.css">
 <link rel="stylesheet" href="css/style.css">
 <script>
@@ -13,7 +13,7 @@
   (function () {
     var force = /[?&]opening\b/.test(location.search);
     var seen = false;
-    try { seen = sessionStorage.getItem('sharcive-opening-seen') === '1'; } catch (e) {}
+    try { seen = sessionStorage.getItem('sharchive-opening-seen') === '1'; } catch (e) {}
     var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (force || (!seen && !reduce)) document.documentElement.classList.add('is-opening');
   })();
@@ -28,7 +28,7 @@
 </div>
 
 <header class="site-header">
-  <a class="site-logo" href="./">Sharcive</a>
+  <a class="site-logo" href="./">Sharchive</a>
   <nav class="site-nav">
     <a href="./" aria-current="page">home</a>
     <a href="about.html">about</a>

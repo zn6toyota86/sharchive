@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sharcive のデータを組み立てる。
+"""Sharchive のデータを組み立てる。
   python3 tools/build.py [--ledger 台帳.xlsx] [--floorplan floorplan.svg] [--placeholders]
 - 台帳の「公開=する」の行から js/photos.js を作る（ファイル名・x・y だけ。キャプション等は出さない）
 - floorplan.svg のメタデータを除き、図の範囲に切り詰めて index.html に埋め込む
@@ -60,7 +60,7 @@ def main():
     o = a.parse_args()
     photos, skipped = load_photos(o.ledger)
     with open(os.path.join(ROOT, "js", "photos.js"), "w", encoding="utf-8") as f:
-        f.write("/* tools/build.py が台帳から生成。手で編集しない */\nwindow.SHARCIVE_PHOTOS = ")
+        f.write("/* tools/build.py が台帳から生成。手で編集しない */\nwindow.SHARCHIVE_PHOTOS = ")
         json.dump(photos, f, ensure_ascii=False, separators=(",", ":"))
         f.write(";\n")
     idx = os.path.join(ROOT, "index.html"); html = open(idx, encoding="utf-8").read()
