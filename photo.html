@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sharcive</title>
+<meta name="robots" content="noindex">
+<style>
+  html, body { margin: 0; height: 100%; background: #fff; }
+  body { display: flex; align-items: center; justify-content: center; height: 100vh; height: 100dvh; }
+  img { display: block; max-width: 100vw; max-height: 100vh; max-height: 100dvh; width: auto; height: auto; object-fit: contain; }
+</style>
+</head>
+<body>
+<img id="photo" alt="">
+<script>
+  // photo.html#shah-5.jpg → photos/shah-5.jpg を画面に収めて表示（キャプション等なし）
+  (function () {
+    var f = decodeURIComponent(location.hash.slice(1));
+    if (!/^[\w.-]+\.(jpe?g|png|webp)$/i.test(f)) { location.replace('./'); return; }
+    document.getElementById('photo').src = 'photos/' + f;
+  })();
+</script>
+</body>
+</html>
