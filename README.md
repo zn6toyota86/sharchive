@@ -1,4 +1,4 @@
-# Sharcive（本番サイト）
+# Sharchive（本番サイト）
 
 ビルド不要の静的サイト。フォルダごと GitHub Pages / Netlify に置けば動く（`tools/` と `README.md` は公開されても害はないが、気になれば除外）。
 
@@ -8,9 +8,8 @@ about.html      about
 css/style.css   見た目すべて（PC / スマホは 640px で切替）
 js/main.js      最寄り写真を別タブで開く処理・オープニング
 js/photos.js    台帳から自動生成（手で触らない）
-assets/exterior.jpg  オープニングの外観写真 ← 仮画像
-assets/logo.svg      オープニングのロゴ   ← 仮（テキスト）
-photos/shah-1.jpg〜shah-92.jpg            ← 仮画像
+assets/logo.svg      オープニングのロゴ（Illustratorでアウトライン化した本番ロゴ）
+photos/shah-1.jpg〜shah-92.jpg            本番写真（92枚）
 photo.html      写真1枚を画面に収めて表示（photo.html#shah-5.jpg）
 tools/build.py  台帳と平面図からデータを作り直す
 ```
